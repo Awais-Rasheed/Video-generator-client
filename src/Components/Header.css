@@ -1,0 +1,97 @@
+.header {
+  width: 90%;
+  margin-left: 5%;
+  margin-top: 2%;
+  height: auto;
+  padding: 2rem;
+  border-radius: 1rem;
+  display: flex;
+  background-color: white;
+  color: purple;
+  justify-content: space-between;
+  position: fixed;
+  z-index: 1000;
+  box-shadow: 15px 10px 5px rgba(0, 0, 0, 0.5);
+}
+
+.title {
+  width: 50%;
+  display: flex;
+}
+
+.title h1 {
+  color: linear-gradient(90deg, #edc0bf 0, #efc4e4 58%);
+  padding: 0px 20px 0px 20px;
+  font-weight: bold;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  line-height: 60px;
+  margin: 0px;
+}
+
+.navlink {
+  width: 15%;
+}
+
+.nav-item:hover {
+  background: linear-gradient(90deg, #edc0bf 0, #efc4e4 58%);
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.nav-item {
+  padding: 10px;
+  line-height: 15px;
+  margin: 0px;
+}
+
+a {
+  color: #4d4ae8;
+  text-decoration: none;
+}
+
+.navbar {
+  justify-content: space-between;
+}
+
+.logout-btn {
+  margin: 10px 10px 0px 0px;
+  background-color: yellow;
+  border: none;
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+@media only screen and (max-width: 767px) {
+  .title h1 {
+    font-size: 16px;
+    padding: 0px;
+    line-height: 0px;
+  }
+
+  .title {
+    width: 60%;
+  }
+
+  .header {
+    width: 90%;
+    margin-left: 5%;
+    margin-top: 2%;
+    height: 40px;
+    display: flex;
+  }
+
+  .header-heading {
+    color: purple;
+    background-color: black;
+  }
+
+  .logout-btn {
+    margin: -15px 0px 0px 20px;
+    background-color: yellow;
+    width: 80px;
+    height: 30px;
+    display: block;
+  }
+}
